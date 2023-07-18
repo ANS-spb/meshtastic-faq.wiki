@@ -1,4 +1,4 @@
-Оглавление
+### Оглавление
 
 [Описание системы](https://github.com/ANS-spb/meshtastic-faq/wiki/1.-Описание-системы)
 
