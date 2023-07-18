@@ -1,5 +1,7 @@
 ### Оглавление
 
+***
+
 [Описание системы](https://github.com/ANS-spb/meshtastic-faq/wiki/1.-Описание-системы)
 
 [Часто задаваемые вопросы](https://github.com/ANS-spb/meshtastic-faq/wiki/2.-Часто-задаваемые-вопросы)
